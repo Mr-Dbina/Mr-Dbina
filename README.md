@@ -38,14 +38,6 @@ I’m a **Computer Science** student majoring in Software Development at Divine 
 
 ---
 
-### Technical Toolkit
-
-<p align="center">
-  <img src="./assets/tech-marquee.svg" width="100%" alt="Technical toolkit: GitHub, Blender, Jupyter, Python, TypeScript, JavaScript, React, Next.js, NestJS, Node.js, PHP, Laravel, C++, PostgreSQL, MySQL, Supabase, Tailwind CSS" />
-</p>
-
----
-
 <table width="100%">
   <tr>
     <td width="65%" valign="middle">
