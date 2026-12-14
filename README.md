@@ -15,29 +15,6 @@ I’m a **Computer Science** student majoring in Software Development at Divine 
 
 ---
 
-### Selected Work
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <p><sub>FREELANCE · OCT 2026 – NOV 2026</sub></p>
-      <h3><a href="https://github.com/Mr-Dbina/YaniMed">YaniMed</a></h3>
-      <p>Hybrid-RAG medical study engine indexing 1,500+ page textbooks with page-exact citations, voice dictation, and an AI-verified 25-question mock exam system.</p>
-      <p><code>TypeScript</code> · <code>Next.js</code> · <code>pgvector</code> · <code>Hybrid RAG</code></p>
-      <p><a href="https://github.com/Mr-Dbina/YaniMed">Explore repository →</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <p><sub>PART-TIME · AUG 2026 – SEP 2026</sub></p>
-      <h3>n8n Automation &amp; Lead Pipelines</h3>
-      <p>Built an internal cold-email automation pipeline that reaches out to generated leads through Gmail and manages scheduled social workflows for Repomanto Digital Labs.</p>
-      <p><code>n8n</code> · <code>Gmail API</code> · <code>Agentic Workflows</code></p>
-      <p><a href="https://nikhosdivina.online">See full experience →</a></p>
-    </td>
-  </tr>
-</table>
-
----
-
 <table width="100%">
   <tr>
     <td width="65%" valign="middle">
