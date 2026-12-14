@@ -40,21 +40,8 @@ I’m a **Computer Science** student majoring in Software Development at Divine 
 
 ### Technical Toolkit
 
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-0B132B?style=flat-square&logo=typescript&logoColor=E84A27" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Next.js-0B132B?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-0B132B?style=flat-square&logo=react&logoColor=E84A27" alt="React" />
-  <img src="https://img.shields.io/badge/JavaScript-0B132B?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/PHP-0B132B?style=flat-square&logo=php&logoColor=E84A27" alt="PHP" />
-  <img src="https://img.shields.io/badge/Python-0B132B?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/n8n-0B132B?style=flat-square&logo=n8n&logoColor=E84A27" alt="n8n" />
-  <img src="https://img.shields.io/badge/Blender-0B132B?style=flat-square&logo=blender&logoColor=E84A27" alt="Blender" />
-  <img src="https://img.shields.io/badge/Linux-0B132B?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-0B132B?style=flat-square&logo=git&logoColor=E84A27" alt="Git" />
-</p>
-
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=mr-dbina&theme=github-light&v=recruiter-heatmap-1&mode=light" width="100%" alt="Christian Divina contribution heatmap" />
+  <img src="./assets/tech-marquee.svg" width="100%" alt="Technical toolkit: GitHub, Blender, Jupyter, Python, TypeScript, JavaScript, React, Next.js, NestJS, Node.js, PHP, Laravel, C++, PostgreSQL, MySQL, Supabase, Tailwind CSS" />
 </p>
 
 ---

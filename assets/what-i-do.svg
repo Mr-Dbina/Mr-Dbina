@@ -40,23 +40,21 @@
         25%, 100% { fill: #CBD5E1; }
       }
 
-      /* Character subtle motion matching portfolio footer */
-      .typing-arm {
-        transform-origin: 678px 186px;
-        animation: typePulse 0.7s ease-in-out infinite alternate;
+      /* Rolling wheels matching portfolio footer illustration */
+      .wheel {
+        transform-box: view-box;
+        animation: wheelSpin 1.8s linear infinite;
       }
-      @keyframes typePulse {
-        from { transform: rotate(-2deg); }
-        to { transform: rotate(3deg); }
+      .w-rear { transform-origin: 606px 216px; }
+      .w-front { transform-origin: 766px 216px; }
+      @keyframes wheelSpin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
       }
-
-      .steam {
-        animation: steamRise 2.4s ease-in-out infinite;
-      }
-      @keyframes steamRise {
-        0% { opacity: 0; transform: translateY(2px); }
-        50% { opacity: 0.85; transform: translateY(-4px); }
-        100% { opacity: 0; transform: translateY(-9px); }
+      @media (prefers-reduced-motion: reduce) {
+        .wheel, .stage, .bar, .speed-line { animation: none; }
+        .s1 { opacity: 1; }
+        .b1 { fill: #E84A27; }
       }
 
       .speed-line {
@@ -131,48 +129,78 @@
   <line x1="540" y1="162" x2="595" y2="162" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="12 8" class="speed-line" />
 
   
-  <line x1="575" y1="254" x2="845" y2="254" stroke="#94A3B8" stroke-width="1.5" />
+  <line x1="548" y1="254" x2="864" y2="254" stroke="#94A3B8" stroke-width="1.6" stroke-linecap="round" />
 
-  
-  <path d="M 632 176 L 632 254 M 632 214 L 664 214 L 664 254" stroke="#0F172A" stroke-width="2" fill="none" stroke-linecap="round" />
+  <!-- Cyclist: line-art rider on vermilion bike, portfolio footer motif -->
+  <g id="cyclist">
+    <path d="M 658 152 L 692 176 L 684 214" stroke="#94A3B8" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.5" />
 
-  
-  <path d="M 702 198 L 814 198 M 716 198 L 716 254 M 798 198 L 798 254" stroke="#0F172A" stroke-width="2" fill="none" stroke-linecap="round" />
+    <g class="wheel w-rear">
+      <circle cx="606" cy="216" r="38" fill="none" stroke="#0F172A" stroke-width="3" />
+      <circle cx="606" cy="216" r="32" fill="none" stroke="#94A3B8" stroke-width="1" />
+      <path d="M 606 184 L 606 248 M 574 216 L 638 216 M 583.4 193.4 L 628.6 238.6 M 628.6 193.4 L 583.4 238.6" stroke="#94A3B8" stroke-width="1" />
+      <circle cx="606" cy="216" r="3.2" fill="#E84A27" />
+    </g>
+    <g class="wheel w-front">
+      <circle cx="766" cy="216" r="38" fill="none" stroke="#0F172A" stroke-width="3" />
+      <circle cx="766" cy="216" r="32" fill="none" stroke="#94A3B8" stroke-width="1" />
+      <path d="M 766 184 L 766 248 M 734 216 L 798 216 M 743.4 193.4 L 788.6 238.6 M 788.6 193.4 L 743.4 238.6" stroke="#94A3B8" stroke-width="1" />
+      <circle cx="766" cy="216" r="3.2" fill="#E84A27" />
+    </g>
 
-  
-  <path d="M 728 197 L 754 197 L 762 166" stroke="#0F172A" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-  <line x1="758" y1="173" x2="754" y2="190" stroke="#E84A27" stroke-width="2" stroke-linecap="round" />
+    <g stroke="#E84A27" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 686 212 L 606 216" />
+      <path d="M 650 152 L 606 216" />
+      <path d="M 650 152 L 686 212" />
+      <path d="M 686 212 L 748 160" />
+      <path d="M 650 152 L 748 160" />
+      <path d="M 748 160 L 766 216" />
+    </g>
 
-  
-  <rect x="774" y="182" width="12" height="15" rx="1.5" fill="#E84A27" stroke="#0F172A" stroke-width="1.5" />
-  <path d="M 786 185 Q 791 185 791 189.5 Q 791 194 786 194" stroke="#0F172A" stroke-width="1.5" fill="none" />
-  <path d="M 778 177 Q 776 172 779 168 M 783 177 Q 785 172 782 168" stroke="#94A3B8" stroke-width="1.4" fill="none" stroke-linecap="round" class="steam" />
+    <path d="M 636 150 L 658 146 L 660 152 L 638 156 Z" fill="#0F172A" />
+    <path d="M 748 160 L 757 152 L 764 162 L 757 173" stroke="#0F172A" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
 
-  
-  <circle cx="668" cy="144" r="11" fill="#F4F6F9" stroke="#0F172A" stroke-width="2" />
-  <path d="M 657 141 Q 668 131 679 140 L 685 140" stroke="#0F172A" stroke-width="2.5" fill="none" stroke-linecap="round" />
-  <path d="M 666 155 L 662 198 L 682 198" stroke="#0F172A" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M 658 196 L 684 196 L 688 214 L 660 214 Z" fill="#0F172A" />
-  <path d="M 684 214 L 686 247" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round" />
-  <rect x="682" y="247" width="15" height="6" rx="2.5" fill="#E84A27" stroke="#0F172A" stroke-width="1.4" />
-  <path d="M 667 166 L 686 185 L 725 193" stroke="#0F172A" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="typing-arm" />
+    <path d="M 656 152 L 700 178 L 692 218" stroke="#0F172A" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 656 152 L 700 178 L 692 218" stroke="#FFFFFF" stroke-width="5.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
 
-  
-  <g class="stage s1">
-    <rect x="722" y="126" width="66" height="24" rx="4" fill="#0B132B" />
-    <text x="755" y="142" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#E84A27">&lt;UI/API/&gt;</text>
+    <path d="M 654 148 L 702 120" stroke="#0F172A" stroke-width="24" fill="none" stroke-linecap="round" />
+    <path d="M 654 148 L 702 120" stroke="#FFFFFF" stroke-width="19.5" fill="none" stroke-linecap="round" />
+    <path d="M 660.5 136 L 667.5 148 M 672.5 129 L 679.5 141 M 684.5 122 L 691.5 134" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round" />
+
+    <path d="M 640 146 L 670 137 L 682 156 L 650 167 Z" fill="#0B132B" />
+
+    <path d="M 700 126 L 728 144 L 750 160" stroke="#0F172A" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 700 126 L 728 144 L 750 160" stroke="#FFFFFF" stroke-width="5.4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="752" cy="161" r="3.6" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6" />
+
+    <circle cx="712" cy="104" r="10.5" fill="#FFFFFF" stroke="#0F172A" stroke-width="2" />
+    <path d="M 703 101 Q 704 93 712 92 Q 721 92 722 100 Q 717 96 711 97 Q 706 98 703 101 Z" fill="#0B132B" />
+    <path d="M 722 105 Q 725 107 722 110" stroke="#0F172A" stroke-width="1.6" fill="none" stroke-linecap="round" />
+    <circle cx="708" cy="108" r="1.3" fill="#0F172A" />
+    <path d="M 714 112 L 719 111" stroke="#0F172A" stroke-width="1.4" stroke-linecap="round" />
+
+    <path d="M 686 212 L 690 214" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M 681 212 L 699 212 L 701 220 L 679 220 Z" fill="#E84A27" stroke="#0F172A" stroke-width="1.6" stroke-linejoin="round" />
   </g>
-  <g class="stage s2">
-    <rect x="722" y="126" width="66" height="24" rx="4" fill="#0B132B" />
-    <text x="755" y="142" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#E84A27">RAG // AI</text>
-  </g>
-  <g class="stage s3">
-    <rect x="722" y="126" width="66" height="24" rx="4" fill="#0B132B" />
-    <text x="755" y="142" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#E84A27">n8n FLOW</text>
-  </g>
-  <g class="stage s4">
-    <rect x="722" y="126" width="66" height="24" rx="4" fill="#0B132B" />
-    <text x="755" y="142" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#E84A27">3D // WEB</text>
+
+  
+  <g transform="translate(0 -64)">
+    <g class="stage s1">
+      <rect x="722" y="126" width="66" height="24" rx="4" fill="#0B132B" />
+      <text x="755" y="142" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#E84A27">&lt;UI/API/&gt;</text>
+    </g>
+    <g class="stage s2">
+      <rect x="722" y="126" width="66" height="24" rx="4" fill="#0B132B" />
+      <text x="755" y="142" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#E84A27">RAG // AI</text>
+    </g>
+    <g class="stage s3">
+      <rect x="722" y="126" width="66" height="24" rx="4" fill="#0B132B" />
+      <text x="755" y="142" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#E84A27">n8n FLOW</text>
+    </g>
+    <g class="stage s4">
+      <rect x="722" y="126" width="66" height="24" rx="4" fill="#0B132B" />
+      <text x="755" y="142" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#E84A27">3D // WEB</text>
+    </g>
   </g>
 
   
