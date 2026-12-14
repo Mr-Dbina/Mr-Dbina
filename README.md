@@ -40,7 +40,7 @@ I'm a **Computer Science** student majoring in Software Development at Divine Wo
   <img src="./assets/tech-marquee.svg" width="100%" alt="Tech stack: GitHub, Blender, Jupyter, Python, TypeScript, JavaScript, React, Next.js, NestJS, Node.js, PHP, Laravel, C++, PostgreSQL, MySQL, Supabase, Tailwind CSS" />
 </p>
 
-### Live projects
+### Projects
 
 <table width="100%">
   <tr>
@@ -68,11 +68,11 @@ I'm a **Computer Science** student majoring in Software Development at Divine Wo
       <p><a href="https://cvstack-beryl.vercel.app"><b>Live demo</b></a> · <a href="https://github.com/Mr-Dbina/cvstack"><b>Code</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://flipbook-xi-drab.vercel.app"><img src="./assets/projects/flipbook.png" width="100%" alt="Flipbook Studio start screen" /></a>
-      <h3>Flipbook Studio</h3>
-      <p>Photo-booth kiosk. Records a short video, adds a frame and filter, and exports a printable flipbook PDF, all in the browser.</p>
-      <p><code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code></p>
-      <p><a href="https://flipbook-xi-drab.vercel.app"><b>Live demo</b></a> · <a href="https://github.com/Mr-Dbina/flipbook-"><b>Code</b></a></p>
+      <a href="https://github.com/Mr-Dbina/CLARO"><img src="./assets/projects/claro.png" width="100%" alt="CLARO start screen with sample student handbook questions" /></a>
+      <h3>CLARO</h3>
+      <p>Student handbook assistant for UST-Legazpi. Answers English, Filipino, and Taglish questions with page citations, using rules instead of an LLM. Unofficial student project.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>FastAPI</code> <code>Python</code></p>
+      <p><a href="https://github.com/Mr-Dbina/CLARO"><b>Code</b></a></p>
     </td>
   </tr>
 </table>
