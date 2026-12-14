@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-label="Christian Divina — Full-Stack, AI, Automation, and 3D Engineer">
+  <defs>
+    <pattern id="blueprint-dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#CBD5E1" />
+    </pattern>
+
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .watermark {
+        font-family: Impact, "Arial Black", sans-serif;
+        font-size: 146px;
+        font-weight: 900;
+        letter-spacing: 10px;
+        fill: #DCE4EE;
+      }
+
+      /* 16s 4-stage cycle for "What I Do" */
+      .stage { opacity: 0; animation: stageCycle 16s infinite; }
+      .s1 { animation-delay: 0s; }
+      .s2 { animation-delay: 4s; }
+      .s3 { animation-delay: 8s; }
+      .s4 { animation-delay: 12s; }
+
+      @keyframes stageCycle {
+        0%, 2% { opacity: 0; transform: translateY(6px); }
+        5%, 22% { opacity: 1; transform: translateY(0px); }
+        25%, 100% { opacity: 0; transform: translateY(-6px); }
+      }
+
+      /* Progress bar highlights */
+      .bar { fill: #CBD5E1; animation: barCycle 16s infinite; }
+      .b1 { animation-delay: 0s; }
+      .b2 { animation-delay: 4s; }
+      .b3 { animation-delay: 8s; }
+      .b4 { animation-delay: 12s; }
+
+      @keyframes barCycle {
+        0%, 24% { fill: #E84A27; }
+        25%, 100% { fill: #CBD5E1; }
+      }
+
+      /* Character subtle motion matching portfolio footer */
+      .typing-arm {
+        transform-origin: 678px 186px;
+        animation: typePulse 0.7s ease-in-out infinite alternate;
+      }
+      @keyframes typePulse {
+        from { transform: rotate(-2deg); }
+        to { transform: rotate(3deg); }
+      }
+
+      .steam {
+        animation: steamRise 2.4s ease-in-out infinite;
+      }
+      @keyframes steamRise {
+        0% { opacity: 0; transform: translateY(2px); }
+        50% { opacity: 0.85; transform: translateY(-4px); }
+        100% { opacity: 0; transform: translateY(-9px); }
+      }
+
+      .speed-line {
+        animation: driftLine 3s linear infinite;
+      }
+      @keyframes driftLine {
+        0% { stroke-dashoffset: 40; }
+        100% { stroke-dashoffset: 0; }
+      }
+    </style>
+  </defs>
+
+  
+  <rect x="1" y="1" width="898" height="338" rx="12" fill="#F4F6F9" stroke="#CBD5E1" stroke-width="1.5" />
+  <rect x="2" y="45" width="896" height="250" fill="url(#blueprint-dots)" />
+
+  
+  <path d="M 1 12 Q 1 1 12 1 L 888 1 Q 899 1 899 12 L 899 45 L 1 45 Z" fill="#0B132B" />
+  <text x="24" y="28" class="mono" font-size="15" font-weight="800" fill="#E84A27">ND</text>
+  <text x="58" y="28" class="mono" font-size="11.5" letter-spacing="1.2" fill="#94A3B8">CHRISTIAN DIVINA // LEGAZPI CITY, PH</text>
+  <circle cx="732" cy="23" r="4" fill="#22C55E" />
+  <text x="744" y="27" class="mono" font-size="11.5" font-weight="700" letter-spacing="1" fill="#F8FAFC">OPEN TO WORK</text>
+
+  
+  <text x="450" y="222" text-anchor="middle" class="watermark">NICKHOS</text>
+
+  
+  <text x="36" y="84" class="mono" font-size="25" font-weight="800" fill="#0F172A">Build. Automate. Scale.</text>
+  <rect x="36" y="94" width="46" height="3.5" fill="#E84A27" />
+
+  
+  <g class="stage s1">
+    <text x="36" y="124" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#E84A27">01 / 04 · FULL-STACK ENGINEERING</text>
+    <text x="36" y="150" class="sans" font-size="20" font-weight="700" fill="#0F172A">Web, Desktop &amp; Mobile Systems</text>
+    <text x="36" y="174" class="sans" font-size="13.5" fill="#334155">Production apps built end-to-end—from schemas and APIs to clean UIs.</text>
+    <text x="36" y="198" class="mono" font-size="11.5" fill="#475569">TypeScript · Next.js · React · PHP · PostgreSQL</text>
+  </g>
+
+  
+  <g class="stage s2">
+    <text x="36" y="124" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#E84A27">02 / 04 · AI &amp; HYBRID-RAG ENGINES</text>
+    <text x="36" y="150" class="sans" font-size="20" font-weight="700" fill="#0F172A">Citation-Grounded Knowledge Systems</text>
+    <text x="36" y="174" class="sans" font-size="13.5" fill="#334155">Indexing 1,500+ page medical textbooks with page-exact RAG &amp; exams.</text>
+    <text x="36" y="198" class="mono" font-size="11.5" fill="#475569">YaniMed · pgvector · Hybrid RAG · Voice Dictation</text>
+  </g>
+
+  
+  <g class="stage s3">
+    <text x="36" y="124" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#E84A27">03 / 04 · AGENTIC AUTOMATION</text>
+    <text x="36" y="150" class="sans" font-size="20" font-weight="700" fill="#0F172A">Autonomous Workflows &amp; Lead Pipelines</text>
+    <text x="36" y="174" class="sans" font-size="13.5" fill="#334155">Connecting internal CRMs, Gmail outreach, and multi-step AI agents.</text>
+    <text x="36" y="198" class="mono" font-size="11.5" fill="#475569">n8n · Gmail API · Webhooks · Agentic Pipelines</text>
+  </g>
+
+  
+  <g class="stage s4">
+    <text x="36" y="124" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#E84A27">04 / 04 · 3D &amp; INTERACTIVE PIPELINES</text>
+    <text x="36" y="150" class="sans" font-size="20" font-weight="700" fill="#0F172A">Interactive Interfaces &amp; 3D Web Assets</text>
+    <text x="36" y="174" class="sans" font-size="13.5" fill="#334155">Shipping responsive motion, custom shaders, and 3D assets for teams.</text>
+    <text x="36" y="198" class="mono" font-size="11.5" fill="#475569">Blender · WebGL · Canvas · Design Systems</text>
+  </g>
+
+  
+  <rect x="36" y="232" width="92" height="3.5" rx="1.5" class="bar b1" />
+  <rect x="136" y="232" width="92" height="3.5" rx="1.5" class="bar b2" />
+  <rect x="236" y="232" width="92" height="3.5" rx="1.5" class="bar b3" />
+  <rect x="336" y="232" width="92" height="3.5" rx="1.5" class="bar b4" />
+
+  
+  <line x1="555" y1="120" x2="625" y2="120" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="18 10" class="speed-line" />
+  <line x1="785" y1="138" x2="855" y2="138" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="14 10" class="speed-line" />
+  <line x1="540" y1="162" x2="595" y2="162" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="12 8" class="speed-line" />
+
+  
+  <line x1="575" y1="254" x2="845" y2="254" stroke="#94A3B8" stroke-width="1.5" />
+
+  
+  <path d="M 632 176 L 632 254 M 632 214 L 664 214 L 664 254" stroke="#0F172A" stroke-width="2" fill="none" stroke-linecap="round" />
+
+  
+  <path d="M 702 198 L 814 198 M 716 198 L 716 254 M 798 198 L 798 254" stroke="#0F172A" stroke-width="2" fill="none" stroke-linecap="round" />
+
+  
+  <path d="M 728 197 L 754 197 L 762 166" stroke="#0F172A" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="758" y1="173" x2="754" y2="190" stroke="#E84A27" stroke-width="2" stroke-linecap="round" />
+
+  
+  <rect x="774" y="182" width="12" height="15" rx="1.5" fill="#E84A27" stroke="#0F172A" stroke-width="1.5" />
+  <path d="M 786 185 Q 791 185 791 189.5 Q 791 194 786 194" stroke="#0F172A" stroke-width="1.5" fill="none" />
+  <path d="M 778 177 Q 776 172 779 168 M 783 177 Q 785 172 782 168" stroke="#94A3B8" stroke-width="1.4" fill="none" stroke-linecap="round" class="steam" />
+
+  
+  <circle cx="668" cy="144" r="11" fill="#F4F6F9" stroke="#0F172A" stroke-width="2" />
+  <path d="M 657 141 Q 668 131 679 140 L 685 140" stroke="#0F172A" stroke-width="2.5" fill="none" stroke-linecap="round" />
+  <path d="M 666 155 L 662 198 L 682 198" stroke="#0F172A" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 658 196 L 684 196 L 688 214 L 660 214 Z" fill="#0F172A" />
+  <path d="M 684 214 L 686 247" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round" />
+  <rect x="682" y="247" width="15" height="6" rx="2.5" fill="#E84A27" stroke="#0F172A" stroke-width="1.4" />
+  <path d="M 667 166 L 686 185 L 725 193" stroke="#0F172A" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="typing-arm" />
+
+  
+  <g class="stage s1">
+    <rect x="722" y="126" width="66" height="24" rx="4" fill="#0B132B" />
+    <text x="755" y="142" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#E84A27">&lt;UI/API/&gt;</text>
+  </g>
+  <g class="stage s2">
+    <rect x="722" y="126" width="66" height="24" rx="4" fill="#0B132B" />
+    <text x="755" y="142" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#E84A27">RAG // AI</text>
+  </g>
+  <g class="stage s3">
+    <rect x="722" y="126" width="66" height="24" rx="4" fill="#0B132B" />
+    <text x="755" y="142" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#E84A27">n8n FLOW</text>
+  </g>
+  <g class="stage s4">
+    <rect x="722" y="126" width="66" height="24" rx="4" fill="#0B132B" />
+    <text x="755" y="142" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#E84A27">3D // WEB</text>
+  </g>
+
+  
+  <line x1="1" y1="295" x2="899" y2="295" stroke="#CBD5E1" stroke-width="1.2" />
+  <path d="M 1 295 L 899 295 L 899 328 Q 899 339 888 339 L 12 339 Q 1 339 1 328 Z" fill="#FFFFFF" />
+
+  <text x="36" y="322" class="mono" font-size="14" font-weight="800" fill="#0F172A">25+</text>
+  <text x="72" y="322" class="sans" font-size="12" fill="#475569">Projects built</text>
+
+  <text x="255" y="322" class="mono" font-size="14" font-weight="800" fill="#E84A27">3</text>
+  <text x="273" y="322" class="sans" font-size="12" fill="#475569">Client projects</text>
+
+  <text x="465" y="322" class="mono" font-size="14" font-weight="800" fill="#0F172A">30+</text>
+  <text x="502" y="322" class="sans" font-size="12" fill="#475569">Technologies used</text>
+
+  <text x="695" y="322" class="mono" font-size="14" font-weight="800" fill="#0F172A">3+</text>
+  <text x="722" y="322" class="sans" font-size="12" fill="#475569">Years building</text>
+</svg>
