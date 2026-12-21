@@ -32,7 +32,7 @@ I'm a **Computer Science** student majoring in Software Development at Divine Wo
   </tr>
   <tr>
     <td><h3>MOMENTUM</h3></td>
-    <td><!-- stats:start --><h3>535 contributions · 68 active days</h3>In the last year, across 17 public repositories<!-- stats:end --></td>
+    <td><!-- stats:start --><h3>558 contributions · 69 active days</h3>In the last year, across 18 public repositories<!-- stats:end --></td>
   </tr>
 </table>
 
