@@ -28,7 +28,7 @@ I'm a **Computer Science** student majoring in Software Development at Divine Wo
   </tr>
   <tr>
     <td><h3>ROLE FIT</h3></td>
-    <td><h3>Full-Stack or AI Engineering Intern · 520 hours</h3>Builds AI-integrated apps end to end: database, API, and interface</td>
+    <td><h3>Full-Stack or AI Engineering Intern · 200 hours</h3>Builds AI-integrated apps end to end: database, API, and interface</td>
   </tr>
   <tr>
     <td><h3>MOMENTUM</h3></td>
@@ -47,7 +47,7 @@ I'm a **Computer Science** student majoring in Software Development at Divine Wo
     <td width="50%" valign="top">
       <a href="https://yani-med.vercel.app"><img src="./assets/projects/yanimed.png" width="100%" alt="YaniMed sign-in page" /></a>
       <h3>YaniMed</h3>
-      <p>Medical study engine. Indexes 1,500+ page textbooks, cites the exact page, and builds AI-verified 25-question mock exams.</p>
+      <p>Medical study engine. Indexes 1,500+ page textbooks, cites the exact page, and builds AI-verified 20-question mock exams.</p>
       <p><code>Next.js</code> <code>NestJS</code> <code>pgvector</code> <code>Hybrid RAG</code></p>
       <p><a href="https://yani-med.vercel.app"><b>Sign-in page (private app)</b></a> · <a href="https://github.com/Mr-Dbina/YaniMed"><b>Code</b></a></p>
     </td>
