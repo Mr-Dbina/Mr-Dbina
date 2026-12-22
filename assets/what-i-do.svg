@@ -287,7 +287,7 @@
   <line x1="1" y1="295" x2="899" y2="295" stroke="#CBD5E1" stroke-width="1.2" />
   <path d="M 1 295 L 899 295 L 899 328 Q 899 339 888 339 L 12 339 Q 1 339 1 328 Z" fill="#FFFFFF" />
 
-  <text x="36" y="322" class="mono" font-size="14" font-weight="800" fill="#0F172A">25+</text>
+  <text x="36" y="322" class="mono" font-size="14" font-weight="800" fill="#0F172A">20+</text>
   <text x="72" y="322" class="sans" font-size="12" fill="#475569">Projects built</text>
 
   <text x="255" y="322" class="mono" font-size="14" font-weight="800" fill="#E84A27">3</text>
